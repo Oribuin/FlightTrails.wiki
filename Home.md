@@ -13,3 +13,6 @@ Here are some plugins we support:
 
 ## Small information for the MySQL Users
 The JDBC Url is jdbc:mysql://host:port/database?useSSL=ssl for those who can't figure out the values
+
+## Preview
+![Preview #1](https://imgur.com/2fNDLSg.gif)        ![Preview #2](https://imgur.com/aNldJOA.gif)
